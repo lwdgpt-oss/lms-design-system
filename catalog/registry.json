@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0-draft",
+  "version": "0.3.0",
   "sourceCommit": "69177cfce249df9ef506da7a8d4aa762e4c24bd7",
   "components": [
     {
@@ -879,6 +879,51 @@
       "sourceReportsUnverified": false,
       "properties": [],
       "variants": []
+    },
+    {
+      "id": "COMP-FILTER-WINDOW-001",
+      "slug": "filter-window",
+      "name": "Окно фильтра",
+      "section": "compositions",
+      "description": "Окно фильтрации: шапка, сброс, подтверждение, основные и дополнительные параметры, поля, история.",
+      "scope": "company",
+      "status": "approved",
+      "applicability": "lms-candidate",
+      "source": "SRC-FIGMA-FILTER-001",
+      "documentation": "https://github.com/lwdgpt-oss/lms-design-system/blob/main/compositions/filter-window/README.md",
+      "demo": null,
+      "figma": "https://www.figma.com/design/nuC4KFMiS36uDWDUp9wKGl/Default-components?node-id=27732-2537",
+      "figmaVerified": true,
+      "reviewedAt": "2026-12-16",
+      "sourceNotes": "Актуальность подтверждена командой LMS; функциональная логика не проверена.",
+      "properties": [
+        "Размещение",
+        "selected",
+        "dateRange",
+        "hover",
+        "inputType",
+        "style",
+        "тип пункта",
+        "type",
+        "hoverFilter"
+      ],
+      "variants": [
+        "С разделами",
+        "Два столбца",
+        "Кнопка",
+        "Поле ввода",
+        "Кнопка + поле",
+        "Двойной параметр",
+        "История"
+      ],
+      "geometry": [
+        "Окно 400 px",
+        "Шапка 44 px",
+        "Пункт 24 px",
+        "Отступы 18 / 16 px",
+        "Радиус 12 px",
+        "Подтверждение 28 × 28 px"
+      ]
     }
   ],
   "foundations": [

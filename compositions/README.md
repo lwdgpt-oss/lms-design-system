@@ -1,6 +1,10 @@
 # Составные компоненты
 
-Справочные записи, статус draft. Не утверждены.
+## Утверждённые записи
+
+- [Окно фильтра](filter-window/README.md) — COMP-FILTER-WINDOW-001, approved для LMS.
+
+## Справочные записи (draft)
 
 - [Аккордеон](accordion/README.md) — кандидат для LMS
 - [Мастер-список](master-list/README.md) — кандидат для LMS
